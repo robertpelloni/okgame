@@ -1,8 +1,0 @@
-# CMake generation dependency list for this directory.
-C:/Users/hyper/workspace/bg/okgame/build_recheck_poco2/CMakeFiles/cmake.verify_globs
-C:/Users/hyper/workspace/bg/okgame/lib/SDL_image/external/zlib/test/CMakeLists.txt
-C:/Users/hyper/workspace/bg/okgame/lib/SDL_image/external/zlib/test/add_subdirectory_exclude_test.cmake.in
-C:/Users/hyper/workspace/bg/okgame/lib/SDL_image/external/zlib/test/add_subdirectory_test.cmake.in
-C:/Users/hyper/workspace/bg/okgame/lib/SDL_image/external/zlib/test/find_package_no_components_test.cmake.in
-C:/Users/hyper/workspace/bg/okgame/lib/SDL_image/external/zlib/test/find_package_test.cmake.in
-C:/Users/hyper/workspace/bg/okgame/lib/SDL_image/external/zlib/test/find_package_wrong_components_test.cmake.in

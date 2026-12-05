@@ -1,1 +1,0 @@
-C:\Users\hyper\workspace\bg\okgame\build_recheck_poco4\lib\SDL_image\external\libwebp-build\webpdsp.dir\Release\webpdsp.lib

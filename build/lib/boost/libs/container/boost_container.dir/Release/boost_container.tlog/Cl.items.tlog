@@ -1,7 +1,0 @@
-C:\Users\hyper\workspace\bg\okgame\lib\boost\libs\container\src\alloc_lib.c;C:\Users\hyper\workspace\bg\okgame\build\lib\boost\libs\container\boost_container.dir\Release\alloc_lib.obj
-C:\Users\hyper\workspace\bg\okgame\lib\boost\libs\container\src\dlmalloc.cpp;C:\Users\hyper\workspace\bg\okgame\build\lib\boost\libs\container\boost_container.dir\Release\dlmalloc.obj
-C:\Users\hyper\workspace\bg\okgame\lib\boost\libs\container\src\global_resource.cpp;C:\Users\hyper\workspace\bg\okgame\build\lib\boost\libs\container\boost_container.dir\Release\global_resource.obj
-C:\Users\hyper\workspace\bg\okgame\lib\boost\libs\container\src\monotonic_buffer_resource.cpp;C:\Users\hyper\workspace\bg\okgame\build\lib\boost\libs\container\boost_container.dir\Release\monotonic_buffer_resource.obj
-C:\Users\hyper\workspace\bg\okgame\lib\boost\libs\container\src\pool_resource.cpp;C:\Users\hyper\workspace\bg\okgame\build\lib\boost\libs\container\boost_container.dir\Release\pool_resource.obj
-C:\Users\hyper\workspace\bg\okgame\lib\boost\libs\container\src\synchronized_pool_resource.cpp;C:\Users\hyper\workspace\bg\okgame\build\lib\boost\libs\container\boost_container.dir\Release\synchronized_pool_resource.obj
-C:\Users\hyper\workspace\bg\okgame\lib\boost\libs\container\src\unsynchronized_pool_resource.cpp;C:\Users\hyper\workspace\bg\okgame\build\lib\boost\libs\container\boost_container.dir\Release\unsynchronized_pool_resource.obj
