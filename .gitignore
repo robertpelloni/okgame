@@ -53,3 +53,7 @@ Desktop.ini
 *.swp
 *~
 NUL
+
+# Rust build output (never track)
+target/
+**/target/
