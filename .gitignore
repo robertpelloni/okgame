@@ -57,3 +57,8 @@ NUL
 # Rust build output (never track)
 target/
 **/target/
+
+# Build logs + JVM crash dumps (never track)
+*.log
+hs_err_pid*.log
+replay_pid*.log
